@@ -1,0 +1,253 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  
+  /* AddisRent Brand Colors */
+  --addis-primary-blue: #003366;
+  --addis-accent-green: #00A86B;
+  --addis-warm-bg: #F7F7F7;
+  --addis-light-gray: #E5E5E5;
+  --addis-white: #FFFFFF;
+  --addis-text-dark: #333333;
+  --addis-hover-orange: #FF8C42;
+  
+  /* Updated Design System Colors */
+  --background: var(--addis-warm-bg);
+  --foreground: var(--addis-text-dark);
+  --card: var(--addis-white);
+  --card-foreground: var(--addis-text-dark);
+  --popover: var(--addis-white);
+  --popover-foreground: var(--addis-text-dark);
+  --primary: var(--addis-primary-blue);
+  --primary-foreground: var(--addis-white);
+  --secondary: var(--addis-light-gray);
+  --secondary-foreground: var(--addis-text-dark);
+  --muted: var(--addis-light-gray);
+  --muted-foreground: #666666;
+  --accent: var(--addis-accent-green);
+  --accent-foreground: var(--addis-white);
+  --destructive: #d4183d;
+  --destructive-foreground: var(--addis-white);
+  --border: var(--addis-light-gray);
+  --input: transparent;
+  --input-background: var(--addis-white);
+  --switch-background: var(--addis-light-gray);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--addis-accent-green);
+  --chart-1: var(--addis-accent-green);
+  --chart-2: var(--addis-primary-blue);
+  --chart-3: var(--addis-hover-orange);
+  --chart-4: #7dd3fc;
+  --chart-5: #f472b6;
+  --radius: 0.5rem;
+  --sidebar: var(--addis-white);
+  --sidebar-foreground: var(--addis-text-dark);
+  --sidebar-primary: var(--addis-primary-blue);
+  --sidebar-primary-foreground: var(--addis-white);
+  --sidebar-accent: var(--addis-warm-bg);
+  --sidebar-accent-foreground: var(--addis-text-dark);
+  --sidebar-border: var(--addis-light-gray);
+  --sidebar-ring: var(--addis-accent-green);
+}
+
+.dark {
+  --background: #1a1a1a;
+  --foreground: #e5e5e5;
+  --card: #262626;
+  --card-foreground: #e5e5e5;
+  --popover: #262626;
+  --popover-foreground: #e5e5e5;
+  --primary: #4ade80;
+  --primary-foreground: #1a1a1a;
+  --secondary: #404040;
+  --secondary-foreground: #e5e5e5;
+  --muted: #404040;
+  --muted-foreground: #a3a3a3;
+  --accent: var(--addis-accent-green);
+  --accent-foreground: #1a1a1a;
+  --destructive: #ef4444;
+  --destructive-foreground: #e5e5e5;
+  --border: #404040;
+  --input: #404040;
+  --ring: var(--addis-accent-green);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: var(--addis-accent-green);
+  --chart-2: #3b82f6;
+  --chart-3: var(--addis-hover-orange);
+  --chart-4: #7dd3fc;
+  --chart-5: #f472b6;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #e5e5e5;
+  --sidebar-primary: var(--addis-accent-green);
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: #262626;
+  --sidebar-accent-foreground: #e5e5e5;
+  --sidebar-border: #404040;
+  --sidebar-ring: var(--addis-accent-green);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* AddisRent Brand Color Utilities */
+  --color-addis-primary: var(--addis-primary-blue);
+  --color-addis-accent: var(--addis-accent-green);
+  --color-addis-warm-bg: var(--addis-warm-bg);
+  --color-addis-light-gray: var(--addis-light-gray);
+  --color-addis-white: var(--addis-white);
+  --color-addis-text: var(--addis-text-dark);
+  --color-addis-hover: var(--addis-hover-orange);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      color: var(--addis-primary-blue);
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      color: var(--addis-primary-blue);
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      color: var(--addis-primary-blue);
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--addis-primary-blue);
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+      color: var(--addis-text-dark);
+    }
+
+    label {
+      font-size: var(--text-sm);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--addis-text-dark);
+    }
+
+    button {
+      font-size: var(--text-sm);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-sm);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+/* AddisRent Custom Utility Classes */
+@layer utilities {
+  .bg-addis-primary {
+    background-color: var(--addis-primary-blue);
+  }
+  
+  .bg-addis-accent {
+    background-color: var(--addis-accent-green);
+  }
+  
+  .bg-addis-warm {
+    background-color: var(--addis-warm-bg);
+  }
+  
+  .text-addis-primary {
+    color: var(--addis-primary-blue);
+  }
+  
+  .text-addis-accent {
+    color: var(--addis-accent-green);
+  }
+  
+  .border-addis-light {
+    border-color: var(--addis-light-gray);
+  }
+  
+  .hover\:bg-addis-hover:hover {
+    background-color: var(--addis-hover-orange);
+  }
+  
+  .ring-addis-accent {
+    --tw-ring-color: var(--addis-accent-green);
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}

@@ -1,0 +1,1 @@
+-- only define the routes at /src/routes/index.js for the pages you want to show
